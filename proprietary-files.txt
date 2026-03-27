@@ -970,6 +970,9 @@ odm/etc/nfc/libnfc-mtp-SN220.conf_24211:vendor/etc/libnfc-nxp.conf
 odm/etc/nfc/libnfc-nci.conf_24211:vendor/etc/libnfc-nci-NXP.conf
 odm/etc/nfc/sn220u.bin_sn220tu_fw_01_01_45:vendor/firmware/pn560.bin
 
+# OPLUS Camera
+odm/lib64/libui.so:vendor/lib64/libui-stock.so;FIX_SONAME
+
 # Ringtones
 my_stock/media/audio/ringtones/OnePlus_new_feeling.ogg:product/media/audio/ringtones/OnePlus_new_feeling.ogg
 my_stock/media/audio/ringtones/OnePlus_tune.ogg:product/media/audio/ringtones/OnePlus_tune.ogg
