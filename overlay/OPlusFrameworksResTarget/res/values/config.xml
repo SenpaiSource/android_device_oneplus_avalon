@@ -291,6 +291,14 @@
         <item>/system_ext/app/OplusTouchWake/OplusTouchWake.apk</item>
     </string-array>
 
+    <!-- Whether to use LiveTap vibration. -->
+    <bool name="config_usesLivetapVibration">true</bool>
+
+    <!-- The default intensity level for haptic feedback. See
+         Settings.System.HAPTIC_FEEDBACK_INTENSITY more details on the constant values and
+         meanings. -->
+    <integer name="config_defaultHapticFeedbackIntensity">3</integer>
+
     <!-- Names of the key handler classes -->
     <string-array name="config_deviceKeyHandlerClasses" translatable="false">
         <item>org.lineageos.settings.device.KeyHandler</item>
