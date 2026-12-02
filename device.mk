@@ -29,6 +29,10 @@ PRODUCT_COPY_FILES += \
 # LiveDisplay
 $(call soong_config_set_bool,OPLUS_LINEAGE_LIVEDISPLAY_HAL,ENABLE_SE,false)
 
+# Media
+PRODUCT_COPY_FILES += \
+    vendor/oneplus/avalon/proprietary/odm/etc/camera/media_profiles.xml:$(TARGET_COPY_OUT_ODM)/etc/media_profiles_V1_0.xml
+
 # OPlus Camera
 $(call inherit-product-if-exists, vendor/oplus/camera/avalon/opluscamera.mk)
 
