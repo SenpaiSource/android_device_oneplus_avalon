@@ -995,22 +995,6 @@ odm/etc/nfc/sn220u.bin_sn220tu_fw_01_01_45:vendor/firmware/pn560.bin
 # OPLUS Camera
 odm/lib64/libui.so:vendor/lib64/libui-stock.so;FIX_SONAME
 
-# OPLUS Display
-odm/bin/hw/vendor.oplus.hardware.displaypanelfeature-service
-odm/bin/cwb_utils_aidl
-odm/etc/init/vendor.oplus.hardware.displaypanelfeature-service.rc
-odm/etc/vintf/manifest/manifest_displaycolorfeature_aidl.xml
-odm/etc/vintf/manifest/manifest_oplus_displaypanelfeature_aidl.xml
-odm/etc/displaycolorfeaturecfg.xml
-odm/lib64/libdisplayaidlapis.so
-odm/lib64/libdisplaycolorfeature.so
-odm/lib64/libdisplayfossfeature_nature.so
-odm/lib64/libdpaservice.so
-vendor/etc/2024-01-12_platform_RSA_license_a226ad89-a187-4b14-9447-d20bfe9dac1a.pfm
-vendor/etc/oem_51_prj_OppoLTM8650_1689712162019.pfm
-vendor/lib64/libcwb_client_vendor.so
-vendor/lib64/libdtlm.so
-
 # Sensors
 vendor/lib64/sensors.qsh.so
 
