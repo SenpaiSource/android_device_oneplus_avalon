@@ -294,10 +294,22 @@
     <!-- Whether to use LiveTap vibration. -->
     <bool name="config_usesLivetapVibration">true</bool>
 
+    <!-- Google Sounds lists external audio under My Sounds. -->
+    <string-array name="config_preloadedUserRingtones" translatable="false">
+        <item>OnePlus_tune.ogg</item>
+        <item>OnePlus_tune_rhythm.ogg</item>
+        <item>OnePlus_new_feeling.ogg</item>
+    </string-array>
+
     <!-- The default intensity level for haptic feedback. See
          Settings.System.HAPTIC_FEEDBACK_INTENSITY more details on the constant values and
          meanings. -->
     <integer name="config_defaultHapticFeedbackIntensity">3</integer>
+
+    <!-- The default intensity level for ring vibrations. See
+         Settings.System.RING_VIBRATION_INTENSITY more details on the constant values and
+         meanings. -->
+    <integer name="config_defaultRingVibrationIntensity">3</integer>
 
     <!-- Names of the key handler classes -->
     <string-array name="config_deviceKeyHandlerClasses" translatable="false">
