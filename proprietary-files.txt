@@ -970,6 +970,11 @@ odm/etc/nfc/libnfc-mtp-SN220.conf_24211:vendor/etc/libnfc-nxp.conf
 odm/etc/nfc/libnfc-nci.conf_24211:vendor/etc/libnfc-nci-NXP.conf
 odm/etc/nfc/sn220u.bin_sn220tu_fw_01_01_45:vendor/firmware/pn560.bin
 
+# Ringtones
+my_stock/media/audio/ringtones/OnePlus_new_feeling.ogg:product/media/audio/ringtones/OnePlus_new_feeling.ogg
+my_stock/media/audio/ringtones/OnePlus_tune.ogg:product/media/audio/ringtones/OnePlus_tune.ogg
+my_stock/media/audio/ringtones/OnePlus_tune_rhythm.ogg:product/media/audio/ringtones/OnePlus_tune_rhythm.ogg
+
 # Sensors
 vendor/lib64/sensors.qsh.so
 
@@ -1064,6 +1069,21 @@ odm/firmware/aw8697_two_error_remaind_RTP_46_162Hz.bin
 odm/firmware/aw8697_two_error_remaind_RTP_46_166Hz.bin
 odm/firmware/aw8697_two_error_remaind_RTP_46_174Hz.bin
 odm/firmware/aw8697_two_error_remaind_RTP_46_178Hz.bin
+odm/firmware/aw8697_Newfeeling_98_162HZ.bin:vendor/firmware/aw8697_Newfeeling_98_162HZ.bin;TRYSRCFIRST
+odm/firmware/aw8697_Newfeeling_98_166HZ.bin:vendor/firmware/aw8697_Newfeeling_98_166HZ.bin;TRYSRCFIRST
+odm/firmware/aw8697_Newfeeling_98_170HZ.bin:vendor/firmware/aw8697_Newfeeling_98_170HZ.bin;TRYSRCFIRST
+odm/firmware/aw8697_Newfeeling_98_174HZ.bin:vendor/firmware/aw8697_Newfeeling_98_174HZ.bin;TRYSRCFIRST
+odm/firmware/aw8697_Newfeeling_98_178HZ.bin:vendor/firmware/aw8697_Newfeeling_98_178HZ.bin;TRYSRCFIRST
+odm/firmware/ringtone_Oneplus_tune_RTP_225.bin:vendor/firmware/ringtone_Oneplus_tune_RTP_225.bin;TRYSRCFIRST
+odm/firmware/ringtone_Oneplus_tune_RTP_225_162Hz.bin:vendor/firmware/ringtone_Oneplus_tune_RTP_225_162Hz.bin;TRYSRCFIRST
+odm/firmware/ringtone_Oneplus_tune_RTP_225_166Hz.bin:vendor/firmware/ringtone_Oneplus_tune_RTP_225_166Hz.bin;TRYSRCFIRST
+odm/firmware/ringtone_Oneplus_tune_RTP_225_174Hz.bin:vendor/firmware/ringtone_Oneplus_tune_RTP_225_174Hz.bin;TRYSRCFIRST
+odm/firmware/ringtone_Oneplus_tune_RTP_225_178Hz.bin:vendor/firmware/ringtone_Oneplus_tune_RTP_225_178Hz.bin;TRYSRCFIRST
+odm/firmware/ringtone_Rhythm_RTP_226.bin:vendor/firmware/ringtone_Rhythm_RTP_226.bin;TRYSRCFIRST
+odm/firmware/ringtone_Rhythm_RTP_226_162Hz.bin:vendor/firmware/ringtone_Rhythm_RTP_226_162Hz.bin;TRYSRCFIRST
+odm/firmware/ringtone_Rhythm_RTP_226_166Hz.bin:vendor/firmware/ringtone_Rhythm_RTP_226_166Hz.bin;TRYSRCFIRST
+odm/firmware/ringtone_Rhythm_RTP_226_174Hz.bin:vendor/firmware/ringtone_Rhythm_RTP_226_174Hz.bin;TRYSRCFIRST
+odm/firmware/ringtone_Rhythm_RTP_226_178Hz.bin:vendor/firmware/ringtone_Rhythm_RTP_226_178Hz.bin;TRYSRCFIRST
 
 # VPU firmware
 vendor/firmware/vpu20_2v.mbn
