@@ -38,6 +38,8 @@ lib_fixups: lib_fixups_user_type = {
     (
         'android.hardware.vibrator-V2-ndk.so',
         'vendor.aac.hardware.richtap.vibrator-V2-ndk.so',
+        'libaacvibrator',
+        'liboplusvibratoreffect',
     ): lib_fixup_odm_suffix,
     (
         'com.qti.sensor.s5k3p9',
