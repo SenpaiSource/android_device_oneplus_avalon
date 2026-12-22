@@ -1104,3 +1104,13 @@ odm/etc/wifi/qca6750/bdwlan.b0i
 odm/etc/wifi/qca6750/bdwlan.elf
 odm/etc/wifi/qca6750/regdb.bin
 odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini
+
+# OplusCamera APS runtime libraries
+odm/lib64/libAlgoProcess.so
+odm/lib64/libapsjpeg.so
+odm/lib64/libapsexif.so
+odm/lib64/libexif-jpeg-aps.so
+odm/lib64/libextendfile.so
+odm/lib64/libalog.so
+odm/lib64/libmsnativefilter.so
+odm/lib64/libAlgoInterface.so
