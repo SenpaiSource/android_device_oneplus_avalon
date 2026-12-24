@@ -4,8 +4,9 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <string-array name="config_devicePluginAllowlist" translatable="false">
-        <item>org.lineageos.settings.device/.AlertSliderPlugin</item>
+    <string-array name="config_pluginAllowlist" translatable="false">
+        <item>com.android.systemui</item>
+        <item>org.lineageos.settings.device</item>
     </string-array>
 
     <!-- Stock OplusPanoramicAODLightController AOD_LUX_LEVEL (27 thresholds) -->
