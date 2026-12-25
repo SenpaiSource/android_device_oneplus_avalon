@@ -35,6 +35,7 @@ $(call soong_config_set_bool,qtidisplay,oplus_udfps,true)
 
 # OPlus Camera
 $(call inherit-product-if-exists, vendor/oplus/camera/avalon/opluscamera.mk)
+$(call inherit-product-if-exists, vendor/oplus/notes/avalon/oplusnotes.mk)
 
 # Overlays
 DEVICE_PACKAGE_OVERLAYS += \
