@@ -23,7 +23,6 @@ from extract_utils_oplus import (
 namespace_imports = [
     'hardware/oplus',
     'vendor/oneplus/sm8650-common',
-    'vendor/qcom/common/vendor/adreno/u',
 ]
 
 
