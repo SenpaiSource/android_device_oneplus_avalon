@@ -1,0 +1,2 @@
+# proc
+genfscon proc /sys/vm/vfs_cache_pressure                                                u:object_r:proc_drop_caches:s0
